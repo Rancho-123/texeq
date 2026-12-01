@@ -1,97 +1,72 @@
-# Installation guide
+# Installation Guide (macOS & Windows)
 
-TeXEq runs as a native macOS app plus an Office add-in. The installer is a standard `.pkg`; no Homebrew, Python or TeX distribution is required.
+TeXEq runs as a native desktop app plus Microsoft Office add-ins. No Homebrew, Python, or TeX distribution is required.
 
-## 1. Requirements
+## 1. System Requirements
 
-| Item | Requirement |
-| --- | --- |
-| Mac | Apple silicon (M1 / M2 / M3 / M4 or later) |
-| macOS | 15 (Sequoia) or later |
-| Office | Microsoft PowerPoint / Word 2019, 2021 or Microsoft 365 — **desktop** apps |
-| Disk | About 20 MB after installation |
-| Internet | Not required for editing and rendering; only for license activation and updates |
+| Item | macOS | Windows |
+| --- | --- | --- |
+| OS | macOS 15 (Sequoia) or later | Windows 10 / 11 |
+| Architecture | Apple silicon (M1 / M2 / M3 / M4+) | Universal (`x64` / `ARM64` / `x86`) |
+| Office | Microsoft Word & PowerPoint 2019 / 2021 / 365 (desktop) | Microsoft Word & PowerPoint 2019 / 2021 / 365 (desktop) |
+| Internet | Not required for local editing/rendering; needed for activation, Cloud OCR, and updates | Same |
 
-Not supported: Intel Macs, Windows, WPS Office, Office for the web, macOS 14 and earlier.
+---
 
-## 2. Download and verify
+## 2. Download & Verify (v3.1.0)
 
-1. Download the latest `TeXEq-<version>-katex-arm64.pkg` from [Releases](https://github.com/Rancho-123/texeq/releases/latest) or the [official website](https://texeq.rancholab.cn/#download).
-2. Each release page lists the SHA-256 checksum and ships a matching `.sha256` file. Verify with:
+Download from the official website (<https://texeq.aiyance.wang>):
 
-   ```bash
-   shasum -a 256 ~/Downloads/TeXEq-2.2.15-katex-arm64.pkg
-   ```
+- **macOS (Apple Notarized)**: `TeXEq-3.1.0-SigmaX.pkg`
+  - SHA-256: `22eed8e3a8d0f1bf892f73844dd74f2baa3a69833ee4187c92d530865aae222a`
+- **Windows (Universal)**: `TeXEq-3.1.0-Windows-Universal.exe`
+  - SHA-256: `50df8d5f06c5547faac4ab382c60bbd8164a2b5ef1baa1d7decf90eef3b09014`
 
-   The output must match the checksum in the release notes. If it does not, delete the file and download it again.
+Verify on macOS:
+```bash
+shasum -a 256 ~/Downloads/TeXEq-3.1.0-SigmaX.pkg
+```
 
-## 3. Install
+Verify on Windows (PowerShell):
+```powershell
+Get-FileHash "$env:USERPROFILE\Downloads\TeXEq-3.1.0-Windows-Universal.exe" -Algorithm SHA256
+```
 
-1. Double-click the `.pkg` and follow the installer (administrator password required).
-2. The package is **not notarized by Apple**. If macOS refuses to open it:
-   - right-click the `.pkg` → **Open** → **Open**, or
-   - open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
-3. When installation finishes, quit and reopen PowerPoint and Word so the ribbon is reloaded.
+---
 
-## 4. Grant Accessibility permission
+## 3. Install on macOS
 
-TeXEq needs **Accessibility** permission to receive double-click events from Office and to write equations back.
+1. Double-click `TeXEq-3.1.0-SigmaX.pkg` and complete the installer (the package is signed with Apple Developer ID and notarized by Apple).
+2. Quit and reopen Microsoft Word and PowerPoint so the **TeXEq** Ribbon tab loads.
+3. Grant **Accessibility** permission on first run so double-click editing responds inside Office:
+   - Open **System Settings → Privacy & Security → Accessibility**
+   - Enable **TeXEq** (or click **+** to add `/Applications/TeXEq.app`)
+   - Reopen Word / PowerPoint.
 
-1. Launch TeXEq once (from `/Applications/TeXEq.app` or from the Office ribbon).
-2. Open **System Settings → Privacy & Security → Accessibility**.
-3. Enable **TeXEq**. If it is not listed, click **+** and add `/Applications/TeXEq.app`.
-4. Quit and reopen Office.
+---
 
-Without this permission, inserting equations may work but double-click editing will not respond.
+## 4. Install on Windows
 
-## 5. First run
+1. Close Microsoft Word and PowerPoint.
+2. Run `TeXEq-3.1.0-Windows-Universal.exe` and follow the setup wizard.
+3. Reopen Word or PowerPoint — the **TeXEq** tab appears in the Ribbon.
 
-- Open PowerPoint or Word. A **TeXEq** tab appears in the ribbon.
-  - PowerPoint: **Insert Equation**, **Inline Equation**.
-  - Word: **Inline**, **Display**, **Numbered**.
-- The first launch starts a **7-day full-feature trial** automatically. No registration or account is needed.
-- After the trial, a license is required to insert or edit equations. Existing equations remain visible, printable and presentable.
+---
 
-## 6. Upgrading
+## 5. Trial, Buyout & Free 3-Year Academic License
 
-- Quit PowerPoint, Word and TeXEq.
-- Install the new `.pkg` over the old version. Settings, trial and license state are preserved.
-- Re-check Accessibility permission after the upgrade if double-click editing stops working.
+- First launch automatically starts a **15-day full-feature free trial** (no account required).
+- After the trial, you can activate with a one-time Standard License (2 devices across Mac & Windows) or a **free 3-year academic license** (`.edu` / `.edu.cn` / `.ac.cn` / `.ac.uk`) from <https://texeq.aiyance.wang/#pricing>.
+- Existing equations remain visible, printable, and presentable even without an active license.
 
-## 7. Troubleshooting
+---
+
+## 6. Troubleshooting
 
 | Symptom | What to try |
 | --- | --- |
-| "Cannot be opened because the developer cannot be verified" | Right-click the `.pkg` → **Open**, or use **System Settings → Privacy & Security → Open Anyway**. |
-| "TeXEq is damaged and can't be opened" | Check the SHA-256 first and re-download. If the checksum matches, remove the quarantine flag: `xattr -dr com.apple.quarantine /Applications/TeXEq.app`, then reopen. |
-| No TeXEq tab in Office | Install using the desktop Office apps (not the Mac App Store web wrapper), quit all Office processes and reopen; check **Tools → Templates and Add-ins** / **Add-ins** in Word and PowerPoint. |
-| Tab is visible but double-click does nothing | Check **System Settings → Privacy & Security → Accessibility**; TeXEq must be enabled. Reopen Office after changing it. |
-| Insert works but the equation cannot be edited later | The equation was not created by TeXEq (for example, a screenshot or a third-party object). Only TeXEq equations and convertible legacy objects keep an editable source. |
-| Trial expired | Existing equations still display and print; obtain a license to continue editing. |
-| Intel Mac | Not supported. macOS 15 + Apple silicon is required. |
+| No TeXEq tab in Office | Ensure you are using the desktop Office apps, quit all Word/PowerPoint processes, and reopen. Check **Templates and Add-ins** / **COM Add-ins**. |
+| macOS double-click does nothing | Verify **System Settings → Privacy & Security → Accessibility → TeXEq** is enabled, then restart Office. |
+| Legacy equation won't convert | Only legacy MathType / AxMath objects that preserve extractable TeX/LaTeX source can be converted; pure bitmap images remain untouched. |
 
-If the problem persists, open an [issue](https://github.com/Rancho-123/texeq/issues) with the TeXEq version, macOS version, Office version, steps to reproduce and a screenshot.
-
-## 8. Uninstall
-
-1. Quit PowerPoint, Word and TeXEq.
-2. Move `/Applications/TeXEq.app` to the Trash.
-3. Optional: remove the helper files the installer created:
-
-   ```bash
-   rm -f ~/Library/LaunchAgents/com.rancholab.eqvilo.watch.plist
-   rm -f ~/Library/Application\ Scripts/com.microsoft.Powerpoint/FormulaPilot.scpt
-   rm -f ~/Library/Application\ Scripts/com.microsoft.Word/MathNestWord.scpt
-   rm -rf ~/Library/Application\ Support/FormulaPilot
-   ```
-
-   The Word global template is at
-   `~/Library/Group Containers/UBF8T346G9.Office/User Content.localized/Startup.localized/Word/TeXEqWordGlobal.dotm`.
-
-4. Restart Office. Documents already containing TeXEq equations keep displaying the equations; the LaTeX source stored in the shape remains readable by TeXEq if you reinstall.
-
-## 9. For lab / classroom deployment
-
-- The `.pkg` can be deployed with your usual macOS management tooling (for example `installer -pkg ... -target /`). It needs administrator rights.
-- The installer writes per-user helper files on first install, using the currently logged-in user.
-- No network access is required for editing; the license server is contacted only for activation, license checks and updates.
+Need help? Open an [Issue](https://github.com/Rancho-123/texeq/issues) or email <rancholab@126.com>.

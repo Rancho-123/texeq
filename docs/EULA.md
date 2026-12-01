@@ -1,7 +1,7 @@
 # End User License Agreement (EULA) and Privacy Policy
 
 The legally binding version is the Chinese text published on the official website:
-<https://texeq.rancholab.cn/legal.html> (version 1.1, updated 2026-11-01).
+<https://texeq.aiyance.wang/legal.html> (version 1.1, updated 2026-11-01).
 
 This file reproduces that text for convenience. If the two differ, the version on the official website prevails.
 
