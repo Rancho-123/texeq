@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <a href="https://texeq.aiyance.wang/en.html"><img src="docs/social-preview.png" alt="TeXEq 3.1.0 — Equations in Office, solved for good" width="860"></a>
+  <a href="https://texeq.aiyance.wang/en.html"><img src="docs/showcase/hero-live.png" alt="TeXEq 3.1.0 — Equations in Office, solved for good" width="880"></a>
 </p>
 
 Convert AI derivations into Word in one click, scale equations synchronously with body text, take over legacy MathType / AxMath objects, capture formulas with built-in Cloud OCR, and round-trip seamlessly across **macOS** and **Windows**.
@@ -76,35 +76,22 @@ Pass the exact same `.docx` or `.pptx` file between macOS and Windows and double
 
 ---
 
-## Interface & Visual Showcase
+## Interface & Visual Showcase (Official Website 1:1 Previews)
 
-### Live Editor & Cloud OCR
-
-| Two-Way Live LaTeX Editor | Built-in Cloud OCR Recognition |
+| 01 · AI to Word | 02 · Typography Sync |
 | :---: | :---: |
-| ![TeXEq live LaTeX editor with instant preview](docs/showcase/latex-editor-live.png) | ![TeXEq Cloud OCR screenshot-to-LaTeX result](docs/showcase/ocr-result-live.png) |
-| Centered live preview + syntax-highlighted LaTeX source | Snip formulas from PDFs/slides and edit clean LaTeX immediately |
+| ![AI derivations straight into Word](docs/showcase/cap-01-ai-to-word.png) | ![Scale text and equations follow synchronously](docs/showcase/cap-02-font-sync.png) |
+| One-click Markdown & LaTeX conversion from DeepSeek / ChatGPT into Word | Proportional scaling with exact mathematical baseline lock |
 
-### Symbol Palette & Formula Library
-
-| Categorized Symbol Palette | Built-in Formula Library |
+| 03 · Dual Editor | 04 · Cloud OCR |
 | :---: | :---: |
-| ![TeXEq symbol palette](docs/showcase/tools-symbols.webp) | ![TeXEq formula library](docs/showcase/formula-library.webp) |
-| 689 searchable offline symbols & operators | Frequently used templates ready for one-click insert |
+| ![Live two-way LaTeX editor and symbol palette](docs/showcase/cap-03-dual-editor.png) | ![Built-in Cloud OCR formula capture](docs/showcase/cap-04-cloud-ocr.png) |
+| Symbol palette + centered live preview + syntax-highlighted LaTeX | Snip nested integrals & matrices from PDFs straight into LaTeX |
 
-### Native Office Integration (PowerPoint & Word)
-
-| PowerPoint SVG Vector Equations | Word Inline / Display / Numbered |
+| 05 · Legacy Takeover | 06 · Cross-Platform (Mac ↔ Windows) |
 | :---: | :---: |
-| ![TeXEq tab in PowerPoint with an SVG equation](docs/powerpoint.png) | ![TeXEq tab in Word with inline, display and numbered equations](docs/word.png) |
-| True SVG vector graphics — crisp at any zoom | Native Word layout with baseline lock & unified numbering |
-
-### Cloud OCR Providers & Preferences
-
-| Official Cloud OCR & Custom API | Preferences & Device Management |
-| :---: | :---: |
-| ![TeXEq OCR provider configuration](docs/showcase/ocr-provider.webp) | ![TeXEq settings](docs/showcase/settings.png) |
-| Out-of-the-box Cloud OCR or your own private API key | Fine-grained typography, numbering, and license controls |
+| ![Double-click legacy MathType and AxMath takeover](docs/showcase/cap-05-legacy-takeover.png) | ![Seamless macOS and Windows round-trip editing](docs/showcase/cap-06-cross-platform.png) |
+| Double-click old MathType / AxMath OLE objects to upgrade in place | Write on Mac, open & double-click edit seamlessly on Windows |
 
 ---
 

@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <a href="https://texeq.aiyance.wang"><img src="docs/social-preview.png" alt="TeXEq 3.1.0 — Office 公式编辑，从此一步到位" width="860"></a>
+  <a href="https://texeq.aiyance.wang"><img src="docs/showcase/hero-live.png" alt="TeXEq 3.1.0 — Office 公式编辑，从此一步到位" width="880"></a>
 </p>
 
 支持 **AI 推导一键落进 Word**、**正文字号同步齐平缩放**、**MathType / AxMath 双击接管** 与 **截图云 OCR 识别**，Mac 与 Windows 无损互通。
@@ -76,35 +76,22 @@ PDF 文献与课件里的多重积分和矩阵，一框还原为可编辑 LaTeX�
 
 ---
 
-## 真实界面与效果预览
+## 官网 1:1 界面与效果预览
 
-### 双向实时编辑器 & 截图云 OCR
-
-| 双向实时 LaTeX 编辑器 | 内置截图云 OCR 识图 |
+| 01 · AI 回答一键落进 Word | 02 · 正文字号同步齐平缩放 |
 | :---: | :---: |
-| ![TeXEq 实时 LaTeX 编辑器](docs/showcase/latex-editor-live.png) | ![TeXEq 云端 OCR 识别结果](docs/showcase/ocr-result-live.png) |
-| 居中实时排版预览 + 底部语法高亮源码双向同步 | 框选 PDF / 课件公式，秒出干净可编辑 LaTeX |
+| ![AI 回答一键转 Word 效果](docs/showcase/cap-01-ai-to-word.png) | ![Word 调字号公式同步缩放对比](docs/showcase/cap-02-font-sync.png) |
+| DeepSeek / ChatGPT 复制即转标准标题与可编辑公式 | 改 Word 正文字号，公式按比例同步缩放且基线齐平 |
 
-### 符号面板 & 公式库
-
-| 分类符号面板 | 常用公式模板库 |
+| 03 · 双向实时编辑器与符号面板 | 04 · 截图云 OCR 一框秒出 |
 | :---: | :---: |
-| ![TeXEq 符号面板](docs/showcase/tools-symbols.webp) | ![TeXEq 公式库](docs/showcase/formula-library.webp) |
-| 29 类 689 条离线符号与算子，可搜可点 | 科研常用结构一键插入，效率翻倍 |
+| ![TeXEq 双向实时编辑器](docs/showcase/cap-03-dual-editor.png) | ![TeXEq 截图云 OCR 识别](docs/showcase/cap-04-cloud-ocr.png) |
+| 左侧分类符号点选 + 居中实时预览 + 底部高亮源码 | 框选 PDF 文献复杂积分与矩阵，秒出干净 LaTeX |
 
-### Word & PowerPoint 原生集成
-
-| PowerPoint 真 SVG 矢量公式 | Word 行内 / 行间 / 编号公式 |
+| 05 · MathType / AxMath 旧公式双击接管 | 06 · Mac 写，Windows 接着改 |
 | :---: | :---: |
-| ![PowerPoint 中的 TeXEq 选项卡与 SVG 公式](docs/powerpoint.png) | ![Word 中的 TeXEq 选项卡与三种公式](docs/word.png) |
-| 真正矢量图形，大屏投影无限放大不失真 | 原生排版基线齐平，支持统一编号与交叉引用 |
-
-### OCR 通道配置 & 偏好设置
-
-| 官方云 OCR & 自定义 API | 偏好设置与设备管理 |
-| :---: | :---: |
-| ![TeXEq OCR 接口配置](docs/showcase/ocr-provider.webp) | ![TeXEq 设置界面](docs/showcase/settings.png) |
-| 免配 Key 开箱即用，也支持接入私有 OCR 服务 | 字号、编号格式、换机授权一站式管理 |
+| ![旧公式双击原位接管](docs/showcase/cap-05-legacy-takeover.png) | ![Mac 与 Windows 双端无损互通](docs/showcase/cap-06-cross-platform.png) |
+| 双击老论文旧公式原位解析升级，无需重敲 | 同一份 `.docx` 跨系统无缝续编，零乱码协作 |
 
 ---
 
